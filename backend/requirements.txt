@@ -1,0 +1,5 @@
+fastapi==0.95.2
+uvicorn[standard]==0.22.0
+google-cloud-speech==2.20.0
+python-multipart==0.0.6
+aiofiles==23.1.0

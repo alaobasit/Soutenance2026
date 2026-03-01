@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>lingua — Prototype</title>
+    <style>
+      body { font-family: Arial, Helvetica, sans-serif; padding: 2rem; }
+      button { margin-right: 8px; }
+      #log { white-space: pre-wrap; margin-top: 1rem; }
+    </style>
+  </head>
+  <body>
+    <h1>lingua — Prototype</h1>
+    <p>Enter the expected phrase, record your voice, then upload for analysis.</p>
+    <input id="target" type="text" placeholder="Type expected phrase here" size="60" value="I would like a cup of coffee please" />
+    <div style="margin-top:1rem;">
+      <button id="record">Start Recording</button>
+      <button id="stop" disabled>Stop</button>
+      <button id="upload" disabled>Upload</button>
+      <button id="play" disabled>Play</button>
+    </div>
+    <div id="log"></div>
+    <h2>Results</h2>
+    <div id="results"></div>
+    <audio id="player" controls style="display:block; margin-top:1rem; width:100%;"></audio>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
